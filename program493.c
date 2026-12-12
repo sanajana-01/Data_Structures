@@ -44,12 +44,7 @@ void InsertLast(PPNODE first, int iNo)
     }
     else        //if LL contains at least one node
     {
-        temp = *first;
-        while(temp -> next != NULL)
-        {
-            temp = temp -> next; 
-        }
-        temp -> next = newn;
+        
     }
 
 }
